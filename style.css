@@ -1,0 +1,160 @@
+/* ----------------------------
+   Global Body Styling
+---------------------------- */
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  background: #96C8A2;
+  display: flex;
+  justify-content: center;      
+  align-items: center;         
+  height: 100vh;               
+  margin: 0;                  
+}
+
+/* ----------------------------
+   Quiz Container Styling
+---------------------------- */
+.quiz-container {
+  background: #43B3AE;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+/* ----------------------------
+   Headings
+---------------------------- */
+h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+h2, h3 {
+  color: #444;
+}
+
+/* ----------------------------
+   Options Container
+---------------------------- */
+.options-container {
+  display: flex;
+  flex-wrap: wrap;             
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+/* ----------------------------
+   General Button Styles
+---------------------------- */
+button {
+  padding: 12px 18px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  transition: 0.2s ease;
+  background-color: #007BFF;
+}
+
+/* ----------------------------
+Hover Effect for Enabled Buttons 
+---------------------------- */
+button:hover:not(:disabled) {
+  background-color: #0056b3;
+  color: white;
+}
+
+/* ----------------------------
+Disabled Button Style 
+---------------------------- */
+button:disabled {
+  background-color: #a6c8ff;
+  color: #fff;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* ----------------------------
+   Option Buttons
+---------------------------- */
+.option-btn {
+  background-color: #f0f0f0;
+  width: 48%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* ----------------------------
+Hover Effect for Option Buttons 
+---------------------------- */
+.option-btn:hover:not(:disabled) {
+  background-color: #e0e0e0;
+}
+
+/* ----------------------------
+Disabled Option Buttons 
+---------------------------- */
+.option-btn:disabled {
+  background-color: #f0f0f0;
+  color: #999;
+  cursor: not-allowed;
+  opacity: 1;
+  border: 1px solid #ccc;
+}
+
+/* ----------------------------
+   Answer Feedback Styles
+---------------------------- */
+.correct {
+  background-color: #28a745 !important;
+  color: white;
+}
+
+.incorrect {
+  background-color: #dc3545 !important;
+  color: white;
+}
+
+.option-btn.correct {
+  color: white;
+}
+
+/* ----------------------------
+   Utility Classes
+---------------------------- */
+.hidden {
+  display: none;
+}
+
+/* ----------------------------
+   Navigation Buttons Container
+---------------------------- */
+.navigation {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+/* ----------------------------
+   Result Section
+---------------------------- */
+#result h2 {
+  margin-top: 30px;
+}
+
+/* ----------------------------
+   Responsive Styles
+---------------------------- */
+@media (max-width: 500px) {
+  .option-btn {
+    width: 100%;  
+  }
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JavaScript Fundamentals Quiz</title>
+  <!-- Link to the external CSS file for styling the quiz layout and appearance -->
+  <link rel="stylesheet" href="style.css"/>
+  <!-- Google Fonts: Roboto for a clean, modern font -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Main quiz container with heading, question number, question text, and options -->
+  <div class="quiz-container">
+    <h1>JavaScript Fundamentals Quiz</h1>
+    <h2 id="question-number">Question 1 of 10</h2>
+    <h3 id="question-text">Loading question...</h3>
+    <div id="options" class="options-container"></div>
+
+     <!-- Navigation section with Previous, Next, and Show Result buttons -->
+    <div class="navigation">
+      <button id="prev-btn" disabled>Previous</button>
+      <button id="next-btn" disabled>Next</button>
+      <button id="show-result-btn" class="hidden">Show Result</button>
+    </div>
+<!-- Result section: displays final score and restart button (hidden by default) -->
+    <div id="result" class="hidden">
+      <h2 id="score-text"></h2>
+      <button id="restart-btn">Restart Quiz</button>
+    </div>
+  </div>
+<!-- Link to the JavaScript file that handles quiz logic and interactivity -->
+  <script src="script.js"></script>
+</body>
+</html>
